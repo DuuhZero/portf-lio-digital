@@ -244,47 +244,6 @@ const Projetos = () => {
         }
       ]
     },
-
-    {
-      id: 'fuelnavigator',
-      title: 'Fuel Navigator - App de Gestão de Consumo',
-      description: (
-        <>
-          <p className="mb-4">
-            Desenvolvi um aplicativo mobile completo para Android que fornece informações precisas sobre consumo de combustível em trajetos. O app permite aos usuários gerenciar dados pessoais e de veículos, calcular estimativas de consumo e gasto baseadas em rotas reais, além de gerar relatórios detalhados de uso.
-          </p>
-          <p>
-            Implementei funcionalidades como CRUD completo de usuários e veículos, sistema de navegação com cálculo automático de consumo baseado nas características do veículo, histórico de rotas, geração de relatórios mensais, e suporte offline com sincronização em nuvem. A aplicação conta com interface responsiva, temas claro/escuro e autenticação segura.
-          </p>
-        </>
-      ),
-      details: [
-        'Desenvolvi CRUD completo para gerenciamento de usuários e veículos.',
-        'Implementei sistema de navegação com busca e salvamento de rotas (online e offline).',
-        'Criei algoritmo de cálculo de consumo de combustível baseado em distância e características do veículo.',
-        'Desenvolvi sistema de histórico de rotas recentemente utilizadas.',
-        'Implementei geração de relatórios semanais/mensais sobre consumo com exportação em PDF.',
-        'Configurei persistência de dados com backup local e sincronização em nuvem.',
-        'Desenvolvi interface responsiva com suporte a temas claro e escuro.',
-        'Implementei autenticação segura com criptografia básica de dados.'
-      ],
-      technologies: ['Android', 'Java', 'Vercel', 'MongoDB', 'OpenRouteService API', 'React Native', 'Material Design'],
-      githubLink: 'https://github.com/DuuhZero/llm-business-rules',
-      softSkills: [
-        {
-          name: 'Planejamento e Organização',
-          description: 'Estruturei o projeto seguindo metodologia ágil com product backlog completo, dividindo 10 user stories em 3 sprints. Priorizei funcionalidades críticas (CRUD, navegação, cálculos) na Sprint 1, features complementares (salvamento, relatórios) na Sprint 2, e refinamentos (UI/UX, autenticação) na Sprint 3.'
-        },
-        {
-          name: 'Foco na Experiência do Usuário',
-          description: 'Desenvolvi interface simples e intuitiva pensando em motoristas que precisam de informações rápidas. Implementei temas claro/escuro para diferentes condições de uso, suporte offline para rotas sem internet, e relatórios visuais que transformam dados brutos em insights acionáveis.'
-        },
-        {
-          name: 'Solução de Problemas Técnicos',
-          description: 'Enfrentei desafios como sincronização online/offline, cálculos precisos de consumo variando por tipo de veículo, e geração eficiente de relatórios. Cada funcionalidade exigiu pesquisa, testes e refinamento para entregar uma aplicação confiável e performática para usuários reais.'
-        }
-      ]
-    },
     {
       id: 'llmbusinessrules',
       title: 'LLM Business Rules - Tradutor de Regras para Código',
